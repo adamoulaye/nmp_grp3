@@ -33,7 +33,6 @@ targets:
       jobs:
         batch_ingest: {schedule: {pause_status: PAUSED}}
         daily_batch: {schedule: {pause_status: PAUSED}}
-        enrich_car: {schedule: {pause_status: PAUSED}}
     workspace:
       host: "https://dbc-122b634f-12f5.cloud.databricks.com"
     variables:
@@ -46,7 +45,6 @@ targets:
       jobs:
         batch_ingest: {schedule: {pause_status: PAUSED}}
         daily_batch: {schedule: {pause_status: PAUSED}}
-        enrich_car: {schedule: {pause_status: PAUSED}}
     workspace:
       host: "https://dbc-122b634f-12f5.cloud.databricks.com"
       root_path: /Workspace/Users/091cb51c-c75a-4daf-9751-85b2d8c7f063/.bundle/nmp/prod
